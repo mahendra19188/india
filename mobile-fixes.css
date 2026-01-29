@@ -1,0 +1,13 @@
+/* Mobile Fixes CSS */
+/* Add any mobile-specific fixes here if needed */
+
+@media (max-width: 768px) {
+  /* Mobile-specific styles */
+  body {
+    font-size: 14px;
+  }
+
+  .container {
+    padding: 10px;
+  }
+}
